@@ -1,0 +1,13 @@
+torch>=2.2
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+pyyaml>=6.0
+fastapi>=0.111
+uvicorn>=0.30
+prometheus-client>=0.20
+matplotlib>=3.7
+tqdm>=4.66
+pydantic>=2.7
+requests>=2.32
+polars>=1.4.1

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it."
+title: "Renewable Energy Integration and Load Forecasting in Green Cloud Infrastructure"
+authors:
+  - family-names: "YourLastName"
+    given-names: "YourFirstName"
+version: "0.1.0"
+date-released: "2025-10-29"
+keywords: [green cloud, renewable energy, forecasting, carbon aware]
+license: "MIT"

@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: green-cloud-api
+spec:
+  replicas: 2
+  selector: { matchLabels: { app: green-cloud-api } }
+  template:
+    metadata:
+      labels: { app: green-cloud-api }
+    spec:
+      containers:
+        - name: api
+          image: green-cloud-forecasting:latest
+          imagePullPolicy: IfNotPresent
+          ports: [{ containerPort: 8000 }]
+          env:
+            - name: MODE
+              value: "mock"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: green-cloud-api
+spec:
+  selector: { app: green-cloud-api }
+  ports: [{ port: 8000, targetPort: 8000 }]
